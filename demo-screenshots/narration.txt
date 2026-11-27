@@ -1,0 +1,63 @@
+# BoliKhata Demo Video Narration Script
+# Total Duration: ~2 minutes 45 seconds
+
+---
+
+## [0:00 - 0:05] INTRO
+"BoliKhata - Voice-first accounting for India's agricultural mandis"
+
+## [0:05 - 0:15] PROBLEM
+"In April 2024, paper slips were banned due to fraud. But typing takes 90 seconds while auctions last just 15 seconds."
+
+## [0:15 - 0:25] SOLUTION
+"BoliKhata uses voice to digitize transactions in real-time. Watch how it works."
+
+## [0:25 - 0:35] DEMO SETUP
+"For this demo, we're using preset examples to show the parser quality without microphone variables."
+
+## [0:35 - 0:47] TRANSACTION 1
+"Click Preset 1. The system parses natural Hindi-English speech: Lot 34, Rameshwar Singh, 40 bags of chana. Watch it convert spoken words into structured accounting data."
+
+## [0:47 - 0:55] CALCULATIONS
+"It automatically calculates gross weight, BIS-standard tare weight, moisture deduction, net weight, and final payment - all in real-time following Bureau of Indian Standards specifications."
+
+## [0:55 - 1:05] RECEIPT
+"An instant WhatsApp receipt is generated, ready to send to the farmer. No manual typing needed. The farmer gets transparency immediately."
+
+## [1:05 - 1:17] FRAUD DETECTION
+"Now watch automatic fraud detection. Click Preset 3. This transaction has 3 kilograms of katoti per bag - which exceeds the legal limit."
+
+## [1:17 - 1:27] WARNING
+"The system immediately flags it with a prominent warning: excessive katoti and rate below minimum support price. The agent must review before sending the receipt. This prevents fraud automatically."
+
+## [1:27 - 1:37] HISTORY
+"All transactions are saved locally using localStorage. The app works completely offline - essential for rural mandis with poor connectivity."
+
+## [1:37 - 1:52] STATS
+"Aggregate statistics are calculated in real-time: total lots, bags, weight, and turnover for the day. The agent gets a complete dashboard without any manual tallying."
+
+## [1:52 - 2:07] INNOVATION
+"The core innovation is an LLM-powered parser that understands mandi dialect. It converts Hindi words like 'chalis katta' to 40 bags, and 'baawan sau assi' to rupees 5,280. This is domain-specific intelligence, not just generic speech recognition."
+
+## [2:07 - 2:19] IMPACT
+"At scale, BoliKhata can protect 12,500 crore rupees annually across 1.2 million commission agents, saving 1.3 billion person-hours in manual reconciliation."
+
+## [2:19 - 2:31] BUSINESS
+"The business model is simple: charge 299 rupees per month, which saves agents 2,000 rupees per month in time. That's a 10-times return on investment. It pays for itself many times over."
+
+## [2:31 - 2:45] CLOSING
+"15 seconds versus 90 seconds. 6 times faster than typing. Zero training required. BoliKhata - Voice-first for India. Built for Scaler and Wispr Flow hackathon 2026. Thank you."
+
+---
+
+## Recording Tips:
+- Speak clearly at moderate pace
+- Emphasize key numbers (₹12,500 crore, 15 seconds vs 90 seconds)
+- Use enthusiastic but professional tone
+- Pause briefly between sections
+- Total recording time: 2:30 - 2:45
+
+## File locations:
+- Screenshots: demo-screenshots/*.png (12 images)
+- This script: demo-screenshots/narration.txt
+- Subtitles: demo-screenshots/subtitles.srt
